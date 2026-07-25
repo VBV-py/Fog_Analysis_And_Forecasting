@@ -1,0 +1,13 @@
+archive/
+dataset/
+__pycache__/
+*.pyc
+frontend/.env
+frontend/config/
+
+
+report/
+assets/
+models/
+dataset/
+assets/*.png
