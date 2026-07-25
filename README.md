@@ -1,13 +1,4 @@
----
-title: IMD Fog Forecasting
-emoji: 🌫️
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.36.0
-app_file: frontend/app.py
-pinned: false
----
+
 
 # 🌫️ Weather Fog Analysis & Forecasting System
 
