@@ -1,0 +1,33 @@
+{
+    "best_model": "Logistic Regression",
+    "feature_cols_file": "feature_cols.txt",
+    "models": {
+        "Logistic Regression": {
+            "file": "logistic_regression_model.joblib",
+            "type": "sklearn",
+            "val_f1": 0.8686,
+            "val_roc_auc": 0.9336
+        },
+        "XGBoost": {
+            "file": "xgboost_model.joblib",
+            "type": "sklearn",
+            "val_f1": 0.8649,
+            "val_roc_auc": 0.9296
+        },
+        "Transformer": {
+            "file": "transformer_model.pt",
+            "type": "pytorch",
+            "model_class": "FogTransformer",
+            "val_f1": 0.8672,
+            "val_roc_auc": 0.9314
+        },
+        "LSTM": {
+            "file": "lstm_model.pt",
+            "type": "pytorch",
+            "model_class": "FogLSTM",
+            "val_f1": 0.8621,
+            "val_roc_auc": 0.9241
+        }
+    },
+    "best_model_file": "best_model.joblib"
+}
