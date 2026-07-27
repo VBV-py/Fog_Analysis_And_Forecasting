@@ -1,5 +1,5 @@
 archive/
-# dataset/
+dataset/
 __pycache__/
 *.pyc
 frontend/.env
@@ -8,6 +8,6 @@ frontend/config/
 
 report/
 assets/
-# models/
+models/
 # dataset/
 assets/*.png
